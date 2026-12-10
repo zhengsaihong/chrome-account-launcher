@@ -36,12 +36,43 @@
 - macOS 15.0+
 - Chrome, Chrome Beta, Chrome Dev 或 Chrome Canary
 
+## 安装
+
+### 方式一：Homebrew（推荐）
+
+```bash
+brew tap zhengsaihong/chrome-account-launcher https://github.com/zhengsaihong/chrome-account-launcher
+brew install accounthub
+```
+
+### 方式二：DMG（磁盘镜像）
+
+1. 从 [Releases](../../releases/latest) 下载 `AccountHub-v1.0.0.dmg`
+2. 双击打开磁盘镜像
+3. 将 `Chrome 账号启动器.app` 拖入 Applications 文件夹
+4. 弹出磁盘镜像
+
+### 方式三：PKG（安装程序）
+
+1. 从 [Releases](../../releases/latest) 下载 `AccountHub-v1.0.0.pkg`
+2. 双击运行安装程序
+3. 按照安装向导完成安装
+4. 应用将安装到 Applications 文件夹
+
+### 方式四：ZIP（手动）
+
+1. 从 [Releases](../../releases/latest) 下载 `AccountHub-v1.0.0.zip`
+2. 解压文件
+3. 将 `Chrome 账号启动器.app` 拖入 Applications 文件夹
+
 ## 快速开始
 
-1. 从 [Releases](../../releases) 下载最新版本
-2. 拖入 Applications 文件夹
-3. 首次运行时完成权限检查
-4. 点击菜单栏图标或打开主窗口
+1. 从 Applications 文件夹或菜单栏启动应用
+2. 首次运行时完成权限授予：
+   - 文件访问权限 - 用于读取 Chrome 配置文件
+   - 辅助功能权限 - 用于切换 Chrome 窗口
+3. 点击菜单栏图标或打开主窗口
+4. 开始搜索和切换账号
 
 ## 权限
 

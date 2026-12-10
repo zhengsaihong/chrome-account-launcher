@@ -36,12 +36,43 @@ Managing multiple Google accounts is common in modern work — different account
 - macOS 15.0+
 - Chrome, Chrome Beta, Chrome Dev, or Chrome Canary
 
+## Installation
+
+### Option 1: Homebrew (Recommended)
+
+```bash
+brew tap zhengsaihong/chrome-account-launcher https://github.com/zhengsaihong/chrome-account-launcher
+brew install accounthub
+```
+
+### Option 2: DMG (Disk Image)
+
+1. Download `AccountHub-v1.0.0.dmg` from [Releases](../../releases/latest)
+2. Double-click to open the disk image
+3. Drag `Chrome 账号启动器.app` to Applications folder
+4. Eject the disk image
+
+### Option 3: PKG (Installer)
+
+1. Download `AccountHub-v1.0.0.pkg` from [Releases](../../releases/latest)
+2. Double-click to run the installer
+3. Follow the installation wizard
+4. The app will be installed to Applications folder
+
+### Option 4: ZIP (Manual)
+
+1. Download `AccountHub-v1.0.0.zip` from [Releases](../../releases/latest)
+2. Unzip the file
+3. Drag `Chrome 账号启动器.app` to Applications folder
+
 ## Quick Start
 
-1. Download the latest version from [Releases](../../releases)
-2. Drag to Applications folder
-3. Run and complete permission check on first launch
-4. Click the menu bar icon or open the main window
+1. Launch the app from Applications folder or menu bar
+2. Grant required permissions on first launch:
+   - File Access - for reading Chrome configuration
+   - Accessibility - for switching Chrome windows
+3. Click the menu bar icon or open the main window
+4. Start searching and switching accounts
 
 ## Permissions
 
