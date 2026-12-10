@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.png" alt="AccountHub" width="120" height="120" />
+  <img src="assets/logo.png" alt="AccountHub" width="120" height="120" />
   
   # AccountHub
   
